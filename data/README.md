@@ -7,4 +7,5 @@ All data files live here:
 
 ## Note
 Most files here are gitignored because they're too large.
-See docs/setup for how to download the data.
+See [DATA.md](../DATA.md) for where each file comes from and how to rebuild it.
+Checksums for the exact files used are in [SHA256SUMS](SHA256SUMS).
