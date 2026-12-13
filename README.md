@@ -123,6 +123,8 @@ python analyze_resilience.py
 
 ## Data Sources
 
+The data files are not in the repo. [DATA.md](DATA.md) lists every source (PLACES 2020 to 2025, FARA, Census boundaries, ACS, SVI, EJI, HOLC, HRSA and others), the scripts that download and derive each file, and checksums for the exact files used.
+
 | Source | Year | Records | Description |
 |--------|------|---------|-------------|
 | [CDC PLACES](https://www.cdc.gov/places/) | 2023 | 2.55M | Census tract health outcomes |
