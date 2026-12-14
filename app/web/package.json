@@ -24,7 +24,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"@testing-library/svelte": "^5.3.1",
 		"@types/node": "^25.3.0",
-		"csv-parse": "^6.1.0",
+		"csv-parse": "^7.0.3",
 		"jsdom": "^29.0.1",
 		"svelte": "^5.45.6",
 		"svelte-check": "^4.3.4",
