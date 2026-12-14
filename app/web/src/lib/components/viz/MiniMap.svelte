@@ -6,10 +6,13 @@
 	 * Links to the full interactive map.
 	 */
 	import { onMount, onDestroy } from 'svelte';
-	import maplibregl from 'maplibre-gl';
+	import * as maplibregl from 'maplibre-gl';
+	import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 	import { Protocol } from 'pmtiles';
 	import { SCORE_COLORS, TILES_CONFIG } from '$lib/components/map/types';
 	import 'maplibre-gl/dist/maplibre-gl.css';
+
+	maplibregl.setWorkerUrl(maplibreWorkerUrl);
 
 	let mapContainer: HTMLDivElement;
 	let map: maplibregl.Map | null = null;
