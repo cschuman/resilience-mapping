@@ -58,10 +58,10 @@ pingouin>=0.5.3
 pmdarima>=2.0.0  # Auto-ARIMA
 
 # Logging and monitoring
-wandb>=0.15.0  # Optional: Experiment tracking
+wandb>=0.31.3  # Optional: Experiment tracking
 
 # Testing
-pytest>=7.4.0
+pytest>=9.2.0
 pytest-cov>=4.1.0
 
 # Code quality
