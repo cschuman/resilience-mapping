@@ -61,7 +61,7 @@ pmdarima>=2.0.0  # Auto-ARIMA
 wandb>=0.31.3  # Optional: Experiment tracking
 
 # Testing
-pytest>=7.4.0
+pytest>=9.2.0
 pytest-cov>=4.1.0
 
 # Code quality
