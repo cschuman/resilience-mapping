@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount, onDestroy } from 'svelte';
-	import maplibregl from 'maplibre-gl';
+	import * as maplibregl from 'maplibre-gl';
+	import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 	import { Protocol } from 'pmtiles';
 	import type { MapApi, MapOptions, TractProperties, ScoreCategory } from './types';
 	import {
@@ -36,6 +37,8 @@
 	const config = $derived({ ...DEFAULT_MAP_OPTIONS, ...options });
 
 	// Component state
+	maplibregl.setWorkerUrl(maplibreWorkerUrl);
+
 	let mapContainer: HTMLDivElement;
 	let map: maplibregl.Map | null = $state(null);
 	let popup: maplibregl.Popup | null = $state(null);
