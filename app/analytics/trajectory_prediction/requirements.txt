@@ -52,7 +52,7 @@ python-dotenv>=1.0.0  # Environment variables
 
 # Statistical tests
 statsmodels>=0.14.0
-pingouin>=0.5.3
+pingouin>=0.7.0
 
 # Time series
 pmdarima>=2.1.1  # Auto-ARIMA
