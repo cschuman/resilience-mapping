@@ -4,7 +4,7 @@
 # Core data science
 pandas>=3.1.2
 numpy>=1.24.0
-scipy>=1.10.0
+scipy>=1.18.1
 
 # Geospatial analysis (for spatial features)
 geopandas>=0.13.0
