@@ -9,7 +9,7 @@ scipy>=1.10.0
 # Geospatial analysis (for spatial features)
 geopandas>=0.13.0
 libpysal>=4.7.0
-esda>=2.5.0
+esda>=2.10.0
 shapely>=2.0.0
 
 # Machine learning
